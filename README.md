@@ -4,6 +4,7 @@
 
 ## 演示
 
+[观看或下载 1 分 54 秒的答辩录屏（MP4）](https://raw.githubusercontent.com/Leonard-cmyk/vqa-meter-lora/main/demo/vqa-demo.mp4)
 
 录屏展示本地推理网页，包括模型结构、训练规模对照、图块注意力和现场问答。问答环节比较不同模型的回答，并展示模型答错的计数样例。录屏中的演示模型为末层 LoRA，下方结果表包含后续六层 LoRA 实验。
 
